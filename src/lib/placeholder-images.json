@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "poster-the-hangover",
+      "description": "Poster for The Hangover",
+      "imageUrl": "https://images.unsplash.com/photo-1668302776137-bda9a1628c4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmdW5ueSUyMHBhcnR5fGVufDB8fHx8MTc2NTc5Nzk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "funny party"
+    },
+    {
+      "id": "poster-inception",
+      "description": "Poster for Inception",
+      "imageUrl": "https://images.unsplash.com/photo-1651103719942-4d9804f46676?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjaXR5JTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc2NTc5Nzk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city architecture"
+    },
+    {
+      "id": "poster-the-dark-knight",
+      "description": "Poster for The Dark Knight",
+      "imageUrl": "https://images.unsplash.com/photo-1514737225560-e39275f9278f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkYXJrJTIwY2l0eXxlbnwwfHx8fDE3NjU3NzYzMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark city"
+    },
+    {
+      "id": "poster-forrest-gump",
+      "description": "Poster for Forrest Gump",
+      "imageUrl": "https://images.unsplash.com/photo-1585240976017-edc2473f9ea3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYW4lMjBzaXR0aW5nfGVufDB8fHx8MTc2NTc5Nzk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man sitting"
+    },
+    {
+      "id": "poster-pulp-fiction",
+      "description": "Poster for Pulp Fiction",
+      "imageUrl": "https://images.unsplash.com/photo-1606245906003-aeac02f008e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHNtb2tpbmd8ZW58MHx8fHwxNzY1Nzc2MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smoking"
+    },
+    {
+      "id": "poster-shawshank-redemption",
+      "description": "Poster for The Shawshank Redemption",
+      "imageUrl": "https://images.unsplash.com/photo-1530589282301-bb3f5b0783f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYW4lMjByYWlufGVufDB8fHx8MTc2NTc5Nzk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man rain"
+    },
+    {
+      "id": "poster-titanic",
+      "description": "Poster for Titanic",
+      "imageUrl": "https://images.unsplash.com/photo-1700164832005-2fa4869d3eee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaGlwJTIwb2NlYW58ZW58MHx8fHwxNzY1Nzk3OTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ship ocean"
+    },
+    {
+      "id": "poster-the-lion-king",
+      "description": "Poster for The Lion King",
+      "imageUrl": "https://images.unsplash.com/photo-1650114129245-9988d63c000e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaW9uJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2NTc5Nzk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lion landscape"
+    },
+    {
+      "id": "poster-spirited-away",
+      "description": "Poster for Spirited Away",
+      "imageUrl": "https://images.unsplash.com/photo-1759157757147-ca561c9cb629?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbmltZSUyMGZhbnRhc3l8ZW58MHx8fHwxNzY1Nzk3OTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime fantasy"
+    },
+    {
+      "id": "poster-parasite",
+      "description": "Poster for Parasite",
+      "imageUrl": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBob3VzZXxlbnwwfHx8fDE3NjU3OTEzNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern house"
+    },
+    {
+      "id": "poster-blade-runner-2049",
+      "description": "Poster for Blade Runner 2049",
+      "imageUrl": "https://images.unsplash.com/photo-1533637041618-f0e4c869801e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmdXR1cmlzdGljJTIwY2l0eXxlbnwwfHx8fDE3NjU3MTgxNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic city"
+    },
+    {
+      "id": "poster-la-la-land",
+      "description": "Poster for La La Land",
+      "imageUrl": "https://images.unsplash.com/photo-1620414713230-564d61a36936?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb3VwbGUlMjBkYW5jaW5nfGVufDB8fHx8MTc2NTc5Nzk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple dancing"
+    }
+  ]
 }
